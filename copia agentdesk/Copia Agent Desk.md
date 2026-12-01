@@ -6,14 +6,14 @@ tags:
   - backup
   - indice
 date_created: 2026-10-24
-date_modified: 2026-11-29
+date_modified: 2026-12-01
 ---
 
 # Copia Agent Desk
 
 Copia de seguridad de todo el contenido de Agent Desk. La primera copia se hizo el 24/10/2026, antes de mover Agent Desk de sitio, y esta versión está actualizada con la instancia nueva. Es una exportación de solo lectura: no se cambió nada en Agent Desk. El historial de git conserva la versión anterior.
 
-- **Última actualización:** 29/11/2026, 08:42 (hora de Madrid), copia programada de Notis (documento completo de origen). Sin cambios de contenido respecto al 27/11.
+- **Última actualización:** 1/12/2026, 08:42 (hora de Madrid), copia programada de Notis (documento completo de origen).
 - **Cuenta usada:** agente Notis (eecefdf7-cd56-460c-99a0-ac4c382a1adc), estado active, capacidades: proyectos, notas, utilidades
 - **Permisos del acceso:** tasks:read, tasks:write, delegations:read, delegations:write, runs:read, runs:write, notes:read, notes:write, projects:read, projects:write, activity:read
 - **Cola en ese momento:** no incluida en el documento de origen.
@@ -22,10 +22,10 @@ Copia de seguridad de todo el contenido de Agent Desk. La primera copia se hizo 
 
 | Elemento | Cantidad |
 |---|---|
-| Proyectos | 3 |
-| Tareas (total) | 24 |
+| Proyectos | 5 |
+| Tareas (total) | 25 |
 | Tareas en backlog | 0 |
-| Tareas en todo | 7 |
+| Tareas en todo | 8 |
 | Tareas en in_progress | 0 |
 | Tareas en review | 1 |
 | Tareas en done | 16 |
@@ -33,7 +33,11 @@ Copia de seguridad de todo el contenido de Agent Desk. La primera copia se hizo 
 | Notas | 4 |
 | Delegaciones | 0 |
 
-## Cambios respecto al 27/11
+## Cambios respecto al 29/11
+
+Dos proyectos nuevos: **Wireguard** (`5c5b1752-c562-402e-b7ec-8ddfea80da45`), sin identificador corto, con la tarea nueva «Versionado de la aplicacion» (`1ae270f8-bd92-4adb-86b0-ae0a8e5e5d91`, todo, sin asignar, sin descripción) en [[Tareas Wireguard]]; y **Seguros Caucion** (`a849deb7-9dbd-4a5a-bca0-0c5af100784a`), sin identificador corto y sin tareas. El resto sin cambios: siguen las 24 tareas anteriores (16 done, 7 todo, 1 review), 4 notas y 0 delegaciones. Hermes e INFRA sin cambios (la clave de Hermes sigue redactada).
+
+## Cambios entre la copia del 27/11 y la del 29/11
 
 Ninguno. Mismos 3 proyectos, 24 tareas (16 done, 7 todo, 1 review), 4 notas y 0 delegaciones. IDs, estados, comentarios y texto de las notas coinciden con la copia del 27/11. Hermes e INFRA sin cambios (la clave de Hermes sigue redactada).
 
@@ -130,6 +134,8 @@ Ninguno.
 | MaraOs | MAOS | b308d5fc-1ddd-45b5-bc05-c8feb20dadf3 | active | 0 | 0 | sin tareas |
 | Biavent | BIA | c7525703-c2c9-4681-bd02-1154b92f25ae | active | 18 | 10 | [[Tareas Biavent]] |
 | Tareas personales | TAP | 70b16875-640f-49d6-88b9-467019761ae4 | active | 5 | 5 | [[Tareas personales]] |
+| Wireguard | — | 5c5b1752-c562-402e-b7ec-8ddfea80da45 | active | 1 | 0 | [[Tareas Wireguard]] |
+| Seguros Caucion | — | a849deb7-9dbd-4a5a-bca0-0c5af100784a | active | 0 | 0 | sin tareas |
 
 ## Tareas
 
@@ -162,6 +168,10 @@ Ninguno.
 - Revisar lo que se guarda en el panel de Biavent (done)
 - Mi nueva tarea (done)
 
+### [[Tareas Wireguard]]
+
+- Versionado de la aplicacion (todo)
+
 ### [[Tareas sin proyecto]]
 
 - Mejorar dashboard (done, asignada a Orion)
@@ -183,7 +193,7 @@ No hay delegaciones en ningún estado.
 
 ## Cola (get_queue)
 
-No incluida en el documento de origen del 29/11.
+No incluida en el documento de origen del 1/12.
 
 
 ## Datos en bruto
