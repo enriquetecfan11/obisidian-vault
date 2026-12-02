@@ -8,7 +8,7 @@ tags:
   - pkm
 project: none
 date_created: 2026-10-05
-date_modified: 2026-10-30
+date_modified: 2026-12-02
 status: active
 ---
 # MOC DevOps
@@ -44,6 +44,10 @@ status: active
 - [[Bases de Datos]]
 - [[QDrant]] — vector database
 - [[Tablas PostgreSQL N8N]]
+
+## Kubernetes
+
+- [[MOC Kubernetes]] — índice para aprender Kubernetes (conceptos, chuletas de kubectl y Helm, recursos)
 
 ## Red e infraestructura personal
 
