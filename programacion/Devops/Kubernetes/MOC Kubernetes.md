@@ -39,6 +39,10 @@ Empieza por el espacio de nombres y el Pod; luego los controladores, la red y la
 - [[Chuleta de kubectl]] — comandos de día a día, agrupados por tarea
 - [[Chuleta de helm]] — repositorios, installs, upgrades y charts
 
+## Tutoriales
+
+- [[Tutorial microservicios k3s]] — desplegar web, back y db en un clúster k3s con kubectl
+
 ## Recursos
 
 - [[Recursos]] — documentación oficial, cursos, vídeos y bookmarks de X
