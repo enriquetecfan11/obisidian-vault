@@ -1,7 +1,9 @@
 ---
 title: Post LinkedIn - Criptografía poscuántica NSA e IA
 red: LinkedIn
-estado: borrador
+estado: programado
+fecha_propuesta: 2026-12-03
+hora_propuesta: "14:00"
 sources:
   - https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
   - https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
@@ -16,8 +18,8 @@ date_modified: 2026-12-03
 
 # Post LinkedIn - Criptografía poscuántica NSA e IA
 
-> [!warning] Borrador
-> No está aprobado ni programado. Pendiente de la imagen (la hará Kike) y de la fecha de publicación.
+> [!info] Programado
+> Jueves 03/12/2026 a las 14:00 (hora de Madrid).
 
 ## Post
 
@@ -32,7 +34,7 @@ Ese mismo día, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI 
 
 Ocho gigantes tecnológicos poniéndose de acuerdo. No es algo que veamos todos los días.
 
-Aunque no existe una amenaza inmediata y generalizada, hay un riesgo que lleva años sobre la mesa: *Harvest Now, Decrypt Later*.
+Aunque no existe una amenaza inmediata y generalizada, hay un riesgo que lleva años sobre la mesa: Harvest Now, Decrypt Later.
 
 Capturar información cifrada hoy para descifrarla mañana.
 
