@@ -1,5 +1,6 @@
 ---
 title: Post LinkedIn - Meta Muse Wonder
+estado: borrador
 fecha_post: 2026-10-13
 date_created: 2026-10-13
 date_modified: 2026-10-13

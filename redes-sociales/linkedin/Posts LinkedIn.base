@@ -26,6 +26,8 @@ views:
       - tags
       - enlace_publicacion
     sort:
+      - property: estado
+        direction: ASC
       - property: formula.fecha
         direction: DESC
     columnSize:
@@ -39,7 +41,7 @@ views:
       - borrador
       - programado
       - publicado
-      - 
+      - descartado
     order:
       - file.name
       - formula.fecha
