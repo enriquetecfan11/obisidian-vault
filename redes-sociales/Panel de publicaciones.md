@@ -4,7 +4,7 @@ tags:
   - linkedin
   - redes-sociales
 date_created: 2026-10-17
-date_modified: 2026-11-27
+date_modified: 2026-12-03
 ---
 
 # Panel de publicaciones
@@ -38,6 +38,7 @@ Tabla que se actualiza sola a partir de las notas «Post LinkedIn» de `redes-so
 
 - [[Post LinkedIn - Meta Muse Wonder - 2026-10-13]] (LinkedIn, sin publicar)
 - Descartado: [[Post LinkedIn - n8n Agents y 3.0 - 2026-10-29]] (26/11/2026)
+- [[Post LinkedIn - Criptografía poscuántica NSA e IA - 2026-12-03]] (LinkedIn, pendiente de aprobación de Kike; sin programar)
 
 ## Estadísticas
 
