@@ -22,28 +22,25 @@ date_modified: 2026-12-03
 ## Post
 
 ```text
-La NSA acaba de pedir que la migración a criptografía poscuántica se acelere «inmediatamente».
+La NSA acaba de pedir que se acelere «inmediatamente» la transición hacia la criptografía poscuántica.
 
-Y el motivo ya no es solo el ordenador cuántico. Es la IA.
+Y el motivo ya no es solo la computación cuántica. También es la inteligencia artificial.
 
-El 2 de diciembre, la NSA explicó que varias empresas de IA de frontera le han comunicado de forma responsable descubrimientos que afectan a la seguridad de algunos sistemas criptográficos que usamos hoy. Ese mismo día, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firmaron un comunicado conjunto: migrar a los estándares PQC del NIST cuanto antes.
+El 2 de diciembre, la NSA reveló que varias empresas de IA habían comunicado descubrimientos que afectan a la seguridad de algunos sistemas criptográficos actuales.
 
-Ocho rivales firmando lo mismo. Eso no pasa todos los días.
+Ese mismo día, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firmaron un comunicado conjunto para acelerar la adopción de la criptografía poscuántica.
 
-Sin dramas, eso sí. El comunicado conjunto de NSA, CISA y la Casa Blanca dice que hoy no hay una amenaza inmediata y generalizada. Pero hay otro aviso de la NSA que importa más: hay adversarios guardando información cifrada para descifrarla cuando puedan. Lo que viaja hoy puede leerse mañana.
+Ocho gigantes tecnológicos poniéndose de acuerdo. No es algo que veamos todos los días.
 
-Matthew Prince, CEO de Cloudflare, lo resumió así: «We're not doomed… but this is no longer a drill».
+Aunque no existe una amenaza inmediata y generalizada, hay un riesgo que lleva años sobre la mesa: *Harvest Now, Decrypt Later*.
 
-Si trabajas en sistemas, tres cosas que puedes hacer ya:
-1. Inventario criptográfico: qué algoritmos usas, dónde y en qué firmware.
-2. TLS 1.3 con intercambio de claves híbrido (clásico + ML-KEM) allí donde se pueda.
-3. Agilidad criptográfica: que cambiar de algoritmo sea configuración, no un proyecto de un año.
+Capturar información cifrada hoy para descifrarla mañana.
 
-¿Tenéis ya un inventario de vuestra criptografía, o todavía nadie sabe dónde vive cada clave?
+Durante años hemos hablado de la computación cuántica como una amenaza futura. Ahora, la inteligencia artificial añade una nueva dimensión al problema.
 
-Fuente (NSA): https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+¿Estamos preparados para una transición criptográfica más rápida de lo que esperábamos?
 
-#Ciberseguridad #IA #CriptografíaPoscuántica #PQC #Tecnología
+\#Ciberseguridad #IA #CriptografíaPoscuántica #Tecnología
 ```
 
 ## Prompt de imagen
