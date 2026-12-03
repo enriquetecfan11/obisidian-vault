@@ -1,9 +1,10 @@
 ---
 title: Post LinkedIn - Criptografía poscuántica NSA e IA
 red: LinkedIn
-estado: programado
-fecha_propuesta: 2026-12-03
-hora_propuesta: "14:00"
+estado: publicado
+fecha_publicacion: 2026-12-03
+hora_publicacion: "14:04"
+enlace_publicacion: https://www.linkedin.com/feed/update/urn:li:share:7534241141718695936/
 sources:
   - https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
   - https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
@@ -18,8 +19,8 @@ date_modified: 2026-12-03
 
 # Post LinkedIn - Criptografía poscuántica NSA e IA
 
-> [!info] Programado
-> Jueves 03/12/2026 a las 14:00 (hora de Madrid).
+> [!success] Publicado
+> Jueves 03/12/2026 a las 14:04 (hora de Madrid). [Ver post en LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7534241141718695936/).
 
 ## Post
 

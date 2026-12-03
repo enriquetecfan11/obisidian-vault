@@ -22,7 +22,7 @@ Vista de calendario de los posts programados y publicados. El detalle (estado, e
 | Vie 06/11/2026 | 14:08 | LinkedIn | [[Post LinkedIn - OpenAI 948 LPE Linux - 2026-11-05]] | Publicado |
 | Lun 16/11/2026 | 14:41 | LinkedIn | [[Post LinkedIn - OpenAI Daybreak Red Team - 2026-11-13]] | Publicado |
 | Vie 27/11/2026 | 14:05 | LinkedIn | [[Post LinkedIn - Inkling 2 Mini Thinking Machines - 2026-11-22]] | Publicado |
-| Jue 03/12/2026 | 14:00 | LinkedIn | [[Post LinkedIn - Criptografía poscuántica NSA e IA - 2026-12-03]] | Programado |
+| Jue 03/12/2026 | 14:04 | LinkedIn | [[Post LinkedIn - Criptografía poscuántica NSA e IA - 2026-12-03]] | Publicado |
 
 ## Relacionado
 - [[Panel de publicaciones]]
