@@ -67,6 +67,8 @@ Estilo: ilustración digital limpia y moderna, apta para LinkedIn.
 
 ## Imagen
 
+![[Post LinkedIn - Criptografía poscuántica NSA e IA - 2026-12-03.png]]
+
 ## Relacionado
 
 - [[Panel de publicaciones]]
