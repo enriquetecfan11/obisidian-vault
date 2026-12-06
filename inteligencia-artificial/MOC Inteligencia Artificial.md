@@ -48,6 +48,7 @@ status: active
 - [[Chatwoot - Evolution APi]] — CRM + WhatsApp
 - [[QDrant]] — vector DB para RAG
 - [[Cómo construir una landing premium con Claude Code]] — Claude Code aplicado a landing
+- [[Los 4 enlaces para trabajar con repositorios de GitHub]] — GitReverse, GitDiagram, Gitingest y GitMCP a partir de una URL de GitHub
 
 ## Seguridad y comunidad
 
