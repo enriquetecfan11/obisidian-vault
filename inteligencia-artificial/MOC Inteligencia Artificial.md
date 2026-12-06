@@ -7,7 +7,7 @@ tags:
   - pkm
 project: none
 date_created: 2026-10-05
-date_modified: 2026-11-12
+date_modified: 2026-12-06
 status: active
 ---
 # MOC Inteligencia Artificial
@@ -17,6 +17,7 @@ status: active
 ## Agentes y sistemas propios
 
 - [[ejercito-empleados-digitales]] — de chat a agentes: harnesses, agents.md, MCP y skills
+- [[Agent Harnesses - Guía visual]] — qué es un agent harness, según Grootendorst (Pi, OpenCode, Hermes, OpenClaw)
 - [[Mara OS]] — software autoalojado (mara-os / mara-ui / mara-device)
 - [[Documentación MCP Linear — ClawdBot]] — MCP Linear en contexto ClawdBot/OpenClaw
 - [[MARA_SCRUM_v3]] — framework Scrum para Mara
