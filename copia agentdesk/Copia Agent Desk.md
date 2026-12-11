@@ -6,14 +6,14 @@ tags:
   - backup
   - indice
 date_created: 2026-10-24
-date_modified: 2026-12-07
+date_modified: 2026-12-11
 ---
 
 # Copia Agent Desk
 
 Copia de seguridad de todo el contenido de Agent Desk. La primera copia se hizo el 24/10/2026, antes de mover Agent Desk de sitio, y esta versión está actualizada con la instancia nueva. Es una exportación de solo lectura: no se cambió nada en Agent Desk. El historial de git conserva la versión anterior.
 
-- **Última actualización:** 7/12/2026, 08:37 (hora de Madrid), copia programada de Notis (documento completo de origen).
+- **Última actualización:** 11/12/2026, 08:48 (hora de Madrid), copia programada de Notis (documento completo de origen).
 - **Cuenta usada:** agente Notis (eecefdf7-cd56-460c-99a0-ac4c382a1adc), estado active, capacidades: proyectos, notas, utilidades
 - **Permisos del acceso:** tasks:read, tasks:write, delegations:read, delegations:write, runs:read, runs:write, notes:read, notes:write, projects:read, projects:write, activity:read
 - **Cola en ese momento:** no incluida en el documento de origen.
@@ -23,15 +23,24 @@ Copia de seguridad de todo el contenido de Agent Desk. La primera copia se hizo 
 | Elemento | Cantidad |
 |---|---|
 | Proyectos | 5 |
-| Tareas (total) | 25 |
+| Tareas (total) | 27 |
 | Tareas en backlog | 0 |
-| Tareas en todo | 8 |
+| Tareas en todo | 9 |
 | Tareas en in_progress | 0 |
 | Tareas en review | 1 |
-| Tareas en done | 16 |
+| Tareas en done | 17 |
 | Tareas en cancelled | 0 |
 | Notas | 4 |
 | Delegaciones | 0 |
+
+## Cambios entre la copia del 7/12 y la del 11/12
+
+Entre medias no hubo copia buena el 9/12. Dos tareas nuevas, ambas sin proyecto y ambas asignadas a un agente (`335a82bc-0687-44f7-9b34-793e04871081`) cuyo nombre no se ha resuelto:
+
+- **Prueba de Max - crear y cambiar estado** (`03e02859-8585-4b2e-ac58-f7bd26a3465b`): todo, prioridad low, autonomía `suggest_only`. Tiene 2 aprobaciones de `claim_task` (una aprobada el 09/12/2026 y otra caducada/rechazada). Ver [[Tareas sin proyecto]].
+- **Prueba de Max 2 - flujo autonomo** (`51711cfc-9069-492a-8517-980f21352119`): done, prioridad low, autonomía `autonomous_low_risk`. Ver [[Tareas sin proyecto]].
+
+Las 25 tareas anteriores, los 5 proyectos, las 4 notas y las 0 delegaciones siguen igual. Hermes e INFRA sin cambios (la clave de Hermes sigue redactada).
 
 ## Cambios entre la copia del 5/12 y la del 7/12
 
@@ -187,6 +196,8 @@ Ninguno.
 ### [[Tareas sin proyecto]]
 
 - Mejorar dashboard (done, asignada a Orion)
+- Prueba de Max - crear y cambiar estado (todo, prioridad low)
+- Prueba de Max 2 - flujo autonomo (done, prioridad low)
 
 Ninguna tarea tiene subtareas, comentarios, runs ni aprobaciones.
 
@@ -205,7 +216,7 @@ No hay delegaciones en ningún estado.
 
 ## Cola (get_queue)
 
-No incluida en el documento de origen del 7/12.
+No incluida en el documento de origen del 11/12.
 
 
 ## Datos en bruto
