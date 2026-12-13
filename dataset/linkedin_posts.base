@@ -24,6 +24,10 @@ views:
       - reposts
       - url
     sort:
+      - property: file.name
+        direction: ASC
+      - property: likes
+        direction: DESC
       - property: date
         direction: DESC
   - type: table
