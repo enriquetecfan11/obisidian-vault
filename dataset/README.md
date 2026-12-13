@@ -12,6 +12,7 @@ Dataset de **249 posts originales** del LinkedIn personal de Enrique Rodriguez V
 
 - **Archivo:** `linkedin_dataset.jsonl`, que es una excepción a la regla de solo .md, pedida por Kike.
 - **SHA-256:** `129cad3203bb3de4ddeedb7183a782009726f5fa9e8e4b1dedbc306171f42193`
+- **Notas por post:** `posts/` tiene una nota por cada línea del JSONL, con las métricas en el frontmatter y el texto literal en el cuerpo. `linkedin_posts.base` las muestra como tabla, por fecha y por likes.
 
 ## Formato
 

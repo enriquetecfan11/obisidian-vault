@@ -1,0 +1,40 @@
+filters:
+  and:
+    - file.inFolder("dataset/posts")
+    - file.ext == "md"
+properties:
+  note.date:
+    displayName: Fecha
+  note.likes:
+    displayName: Likes
+  note.comments:
+    displayName: Comentarios
+  note.reposts:
+    displayName: Reposts
+  note.url:
+    displayName: Enlace
+views:
+  - type: table
+    name: Por fecha
+    order:
+      - file.name
+      - date
+      - likes
+      - comments
+      - reposts
+      - url
+    sort:
+      - property: date
+        direction: DESC
+  - type: table
+    name: Por likes
+    order:
+      - file.name
+      - date
+      - likes
+      - comments
+      - reposts
+      - url
+    sort:
+      - property: likes
+        direction: DESC
