@@ -6,14 +6,14 @@ tags:
   - backup
   - indice
 date_created: 2026-10-24
-date_modified: 2026-12-11
+date_modified: 2026-12-13
 ---
 
 # Copia Agent Desk
 
 Copia de seguridad de todo el contenido de Agent Desk. La primera copia se hizo el 24/10/2026, antes de mover Agent Desk de sitio, y esta versión está actualizada con la instancia nueva. Es una exportación de solo lectura: no se cambió nada en Agent Desk. El historial de git conserva la versión anterior.
 
-- **Última actualización:** 11/12/2026, 08:48 (hora de Madrid), copia programada de Notis (documento completo de origen).
+- **Última actualización:** 13/12/2026, 08:36 (hora de Madrid), copia programada de Notis (documento completo de origen).
 - **Cuenta usada:** agente Notis (eecefdf7-cd56-460c-99a0-ac4c382a1adc), estado active, capacidades: proyectos, notas, utilidades
 - **Permisos del acceso:** tasks:read, tasks:write, delegations:read, delegations:write, runs:read, runs:write, notes:read, notes:write, projects:read, projects:write, activity:read
 - **Cola en ese momento:** no incluida en el documento de origen.
@@ -30,8 +30,12 @@ Copia de seguridad de todo el contenido de Agent Desk. La primera copia se hizo 
 | Tareas en review | 1 |
 | Tareas en done | 17 |
 | Tareas en cancelled | 0 |
-| Notas | 4 |
+| Notas | 5 |
 | Delegaciones | 0 |
+
+## Cambios entre la copia del 11/12 y la del 13/12
+
+Nota nueva: [[Análisis Reel - contexto, autorización falsa y guardarraíles de IA]] (`26f4705c-49d4-410f-9590-68408873b193`), creada el 11/12/2026 a las 18:04 (hora de Madrid) por el agente Max, sin proyecto. Es un análisis de un reel de Instagram sobre contexto, autorización falsa y guardarraíles de IA. Los 5 proyectos, las 27 tareas (17 done, 9 todo, 1 review), las 4 notas anteriores y las 0 delegaciones siguen igual. Hermes e INFRA sin cambios (la clave de Hermes sigue redactada).
 
 ## Cambios entre la copia del 7/12 y la del 11/12
 
@@ -209,6 +213,7 @@ Ninguna tarea tiene subtareas, comentarios, runs ni aprobaciones.
 | [[Hermes Homelab Api]] | Enrique Rodriguez Vela (humano) | ninguno | 30/10/2026 | 30/10/2026 |
 | [[Reuniones QR asociadas a evento]] | Chati (agente) | Biavent | 05/11/2026 | 05/11/2026 |
 | [[Cosas para mirar]] | Enrique Rodriguez Vela (humano) | ninguno | 23/11/2026 | 23/11/2026 |
+| [[Análisis Reel - contexto, autorización falsa y guardarraíles de IA]] | Max (agente) | ninguno | 11/12/2026 | 11/12/2026 |
 
 ## Delegaciones
 
@@ -216,7 +221,7 @@ No hay delegaciones en ningún estado.
 
 ## Cola (get_queue)
 
-No incluida en el documento de origen del 11/12.
+No incluida en el documento de origen del 13/12.
 
 
 ## Datos en bruto
