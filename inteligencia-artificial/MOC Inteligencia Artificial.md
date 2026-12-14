@@ -7,7 +7,7 @@ tags:
   - pkm
 project: none
 date_created: 2026-10-05
-date_modified: 2026-12-06
+date_modified: 2026-12-14
 status: active
 ---
 # MOC Inteligencia Artificial
@@ -21,7 +21,7 @@ status: active
 - [[Mara OS]] — software autoalojado (mara-os / mara-ui / mara-device)
 - [[Documentación MCP Linear — ClawdBot]] — MCP Linear en contexto ClawdBot/OpenClaw
 - [[MARA_SCRUM_v3]] — framework Scrum para Mara
-- [[MARA_SCRUM_PROMPT]] — prompt Scrum asociado
+- [[Mara Scrum - Prompt]] — prompt Scrum asociado
 - [[OpenCode - Orquestador de agentes]] — orquestador OpenCode: frontera decide, local/barato ejecutan
 - [[Beatdeck - Presentaciones como software]] — Beatdeck: charlas como beats + skill para agentes
 - [[Company brain - El cerebro de tu empresa]] — el conocimiento del negocio en markdown con el LLM enchufado
@@ -29,6 +29,7 @@ status: active
 ## Custom GPTs y prompts
 
 - [[MOC Custom GPTs]] — catálogo de GPTs personalizados del vault
+- [[MOC Prompts]] — biblioteca de prompts reutilizables, por categoría
 - [[gpts-recursos-herramientas]] — GPTs públicos recomendados (n8n, Make, CrewAI…)
 - [[LLM Prompts - Notas]] — colección de prompts LLM
 - [[Biblioteca de Prompts para Generación de Imágenes IA]] — prompts de imagen

@@ -7,10 +7,13 @@ tags:
   - midjourney
   - prompt-engineering
   - stable-diffusion
+  - prompt
+  - imagenes
 project: "none"
 status: "pendiente"
 date_created: "2026-03-01"
 date_modified: "2026-03-01"
+uso: "Biblioteca de prompts de ejemplo para generar imágenes con IA, agrupados por estilo."
 ---
 # 🎨 Biblioteca de Prompts para Generación de Imágenes IA
 

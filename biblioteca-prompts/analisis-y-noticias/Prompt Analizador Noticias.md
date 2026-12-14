@@ -8,11 +8,17 @@ tags:
   - noticias
   - prompt-engineering
   - work
+  - prompt
+  - analisis-y-noticias
 project: "none"
 status: "pendiente"
 date_created: "2026-03-01"
 date_modified: "2026-03-01"
+uso: "Prompt de sistema para puntuar noticias empresariales en JSON por impacto, relevancia y sentimiento."
 ---
+## Prompt
+
+```text
 [SISTEMA]
 Eres un Analista de Noticias Empresariales.
 Tu tarea es procesar un lote de noticias y:
@@ -75,6 +81,7 @@ Genera salida solo JSON con este esquema:
 }
 
 Responde exclusivamente con ese JSON; sin prosa adicional.
+```
 
 ## Relacionado
 - [[Arvis - El jefe]] — agente noticias

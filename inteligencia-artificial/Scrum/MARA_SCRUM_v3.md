@@ -170,6 +170,6 @@ Trigger para arrancar: `"Mara, Scrum ON — Sprint 1: Crons Warren/Scout"`
 | **3.1** | **Proyecto MaraOs en Linear · MCP HTTP endpoint definido · Atlas accede a Linear · Sprint 1: Crons Warren/Scout** |
 
 ## Relacionado
-- [[MARA_SCRUM_PROMPT]] — prompt asociado
+- [[Mara Scrum - Prompt]] — prompt asociado
 - Mara — agente Mara
 - [[Mara OS]] — software

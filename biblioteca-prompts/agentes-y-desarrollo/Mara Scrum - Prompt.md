@@ -6,11 +6,16 @@ tags:
   - mara
   - prompt-engineering
   - scrum
+  - prompt
+  - agentes-y-desarrollo
 pipeline: wiki
 status: active
 project: none
 date_created: 2026-04-09
 date_modified: 2026-04-09
+aliases:
+  - MARA_SCRUM_PROMPT
+uso: "System prompt de Mara como Scrum Master/PO en OpenClaw, con daily, weekly y Linear."
 ---
 # Mara — Prompt Scrum (token-optimizado)
 
