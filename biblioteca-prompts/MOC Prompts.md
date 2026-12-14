@@ -45,6 +45,37 @@ Biblioteca de prompts reutilizables del vault. Cada categoría es una subcarpeta
 
 - [[LLM Prompts - Notas]] — nota general con una instrucción reutilizable para pedir al LLM que piense y dé su mejor respuesta.
 
+## Prompts de sistema (Custom GPTs)
+
+Los prompts de sistema de los Custom GPTs se quedan en su propio catálogo, `inteligencia-artificial/Custom GPTS/`, y no se mueven a esta biblioteca. El catálogo completo está en [[MOC Custom GPTs]].
+
+- [[Analizador de Facturas]] — prompt para leer y desglosar facturas.
+- [[Arquitecto IA]] — system prompt de arquitecto de soluciones IA.
+- [[Asistente Gestor Dinamico]] — asistente de estrategia para el Gestor Dinámico de Contenido.
+- [[Asistente Inversiones Financieras]] — asistente de informes de inversiones.
+- [[Creador Visual]] — genera prompts visuales educativos e ilustraciones.
+- [[Experto Fraseologia Aérea]] — experto en fraseología aeronáutica.
+- [[Experto SEO - Wordpress]] — experto en redacción SEO y WordPress.
+- [[Experto en Arduino]] — experto en programación de Arduino.
+- [[Experto en RRHH]] — experto en recursos humanos.
+- [[Experto en generación de imágenes]] — prompts de imagen para Flux y Stable Diffusion.
+- [[Extracto Inteligente de Datos PDF para Productos]] — extrae productos y servicios de un PDF.
+- [[GPT Maestro]] — crea instrucciones para otros GPTs personalizados.
+- [[Generador de Documentos]] — genera preguntas a partir de documentos.
+- [[Generador de Preguntas y Respuestas Contextuales]] — prompts de Q&A contextual.
+- [[Generador de archivos RAG]] — prepara archivos de preguntas y respuestas para RAG.
+- [[Infografias GPT]] — genera prompts visuales e infografías.
+- [[Instructor de Drones]] — instructor de drones.
+- [[LLM-as-Judge]] — prompts de sistema para evaluar respuestas con un LLM como juez.
+- [[Ghostwriter de LinkedIn]] — ghostwriter de LinkedIn, versión ampliada.
+- [[Linkedin Ghostwriter]] — ghostwriter de LinkedIn, versión base.
+- [[inteligencia-artificial/Custom GPTS/Thumbnail Builder|Thumbnail Builder]] — miniaturas de LinkedIn (versión en la raíz de Custom GPTS).
+- [[inteligencia-artificial/Custom GPTS/Linkedin Agents/Thumbnail Builder|Thumbnail Builder (LinkedIn Agents)]] — variante en LinkedIn Agents.
+- [[Meteorólogo Experto]] — análisis de datos meteorológicos.
+- [[Rag Generator Master]] — prepara archivos de preguntas y respuestas para RAG.
+- [[Ticket App]] — extrae datos de tickets de compra.
+- [[preguntas-y-respuestas]] — genera preguntas y respuestas a partir de documentos.
+
 ## Cómo añadir un prompt
 
 1. Crea una nota en la subcarpeta de su categoría.

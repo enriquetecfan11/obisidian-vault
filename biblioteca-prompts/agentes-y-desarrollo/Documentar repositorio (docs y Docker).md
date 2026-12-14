@@ -45,6 +45,11 @@ Reglas:
 - Si encuentras configuraciones incompletas o dudas en el código, añade una nota de `[REVISAR]` en ese punto.
 ````
 
+## Variables
+
+- No tiene marcadores que haya que rellenar antes de usarlo.
+- `[REVISAR]` — no es una variable a rellenar: es la marca que el prompt pide añadir donde haya configuraciones incompletas o dudas en el código.
+
 ## Notas
 
 - Este prompt documenta un solo repositorio. [[Documentar proyectos (workspace multi-repo)]] consolida después varios repositorios en un único «segundo cerebro» central, normalmente después de ejecutar este prompt en cada repo.
