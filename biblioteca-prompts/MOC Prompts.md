@@ -38,6 +38,8 @@ Biblioteca de prompts reutilizables del vault. Cada categoría es una subcarpeta
 ## Agentes y desarrollo
 
 - [[Mara Scrum - Prompt]] — system prompt de Mara como Scrum Master/PO en OpenClaw, con daily, weekly y Linear.
+- [[Documentar repositorio (docs y Docker)]] — prompt para documentar un único repositorio: carpeta `/docs` (arquitectura, setup, referencia y despliegue con Docker) y `README.md`.
+- [[Documentar proyectos (workspace multi-repo)]] — prompt para consolidar la documentación de varios repositorios en un «segundo cerebro» técnico centralizado.
 
 ## General
 
