@@ -89,4 +89,5 @@ Antes de nada pregunta al usuario cualquier cosa para que pueda hacer todo
 ## Notas
 
 - Este prompt consolida varios repositorios en un único «segundo cerebro» central. Normalmente se usa después de pasar [[Documentar repositorio (docs y Docker)]] por cada repo, para que cada uno tenga ya su `README.md` y su carpeta de documentación (`docs/`).
+- Paso 3 de la serie: [[AGENTS.md por repositorio (living documentation)]] crea un `AGENTS.md` en cada repo para que mantenga el segundo cerebro actualizado.
 - Ver [[MOC Prompts]].

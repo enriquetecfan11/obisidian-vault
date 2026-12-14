@@ -53,4 +53,5 @@ Reglas:
 ## Notas
 
 - Este prompt documenta un solo repositorio. [[Documentar proyectos (workspace multi-repo)]] consolida después varios repositorios en un único «segundo cerebro» central, normalmente después de ejecutar este prompt en cada repo.
+- Paso 3 de la serie: [[AGENTS.md por repositorio (living documentation)]] crea un `AGENTS.md` en cada repo para que mantenga el segundo cerebro actualizado.
 - Ver [[MOC Prompts]].
