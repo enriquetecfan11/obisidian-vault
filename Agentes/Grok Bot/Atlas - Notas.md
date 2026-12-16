@@ -35,6 +35,10 @@ Ninguna. Ver [[Rutinas y cronjobs]].
 
 Nunca borra información importante sin autorización.
 
+## Procedimiento
+
+Convenciones del vault, reglas de commits y uso del clon y los scripts: [[Atlas - Procedimiento del vault]].
+
 ## Chat
 
 Se le habla en su propio chat de Grok Bot.
