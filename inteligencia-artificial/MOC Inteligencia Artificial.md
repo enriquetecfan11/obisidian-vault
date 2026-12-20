@@ -7,7 +7,7 @@ tags:
   - pkm
 project: none
 date_created: 2026-10-05
-date_modified: 2026-12-14
+date_modified: 2026-12-20
 status: active
 ---
 # MOC Inteligencia Artificial
@@ -25,6 +25,7 @@ status: active
 - [[OpenCode - Orquestador de agentes]] — orquestador OpenCode: frontera decide, local/barato ejecutan
 - [[Beatdeck - Presentaciones como software]] — Beatdeck: charlas como beats + skill para agentes
 - [[Company brain - El cerebro de tu empresa]] — el conocimiento del negocio en markdown con el LLM enchufado
+- [[Rethinking Claude Code - Buenas prácticas para sesiones largas]] — del prompt al setup: auto mode, deny rules, sandbox, cloud, hooks, CI y Projects
 
 ## Custom GPTs y prompts
 
