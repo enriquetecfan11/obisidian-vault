@@ -8,7 +8,7 @@ tags:
   - pkm
 project: none
 date_created: 2026-10-05
-date_modified: 2026-12-02
+date_modified: 2026-12-22
 status: active
 ---
 # MOC DevOps
@@ -51,6 +51,7 @@ status: active
 
 ## Red e infraestructura personal
 
+- [[Configuración de HomeLab entero]] — arquitectura, equipos, direccionamiento, Proxmox, ZimaBoard/OMV, Hermes y checklist
 - [[Guía Completa - Raspberry Pi Gateway con Tailscale, WireGuard y Pi-hole]]
 - [[01 - Dispositivos Apple]]
 - [[02 - PCs]]
