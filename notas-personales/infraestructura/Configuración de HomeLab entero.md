@@ -19,9 +19,9 @@ date_modified: 2026-12-22
 
 **Propietario:** Enrique Rodríguez (Quique)  
 **Actualizado:** 22 de diciembre de 2026  
-**Estado:** documento de referencia y configuración objetivo.
+**Estado:** migración de red completada y configuración vigente.
 
-> Las IP estáticas nuevas han sido acordadas, pero no se ha recibido aún la salida de verificación de los scripts de cambio. Se distinguen las configuraciones observadas de las propuestas. No se incluyen claves, contraseñas ni tokens.
+> Migración de red completada el 22 de diciembre de 2026 con IPs estáticas definitivas en `192.168.1.0/24` (ZimaBoard `.98`, PVE `.99`, LXC `.210–.214`). Se han resuelto los problemas de DNS y autenticación de Hermes, y se han actualizado Sirius, ZenNotes MCP y Personal Dashboard. No se incluyen claves, contraseñas ni tokens.
 
 ## 1. Objetivo y arquitectura
 
@@ -50,7 +50,7 @@ flowchart TD
 
 ## 2. Equipos físicos
 
-| Equipo | Hardware | SO / plataforma | Uso | Disponibilidad | IP objetivo |
+| Equipo | Hardware | SO / plataforma | Uso | Disponibilidad | IP estática |
 |---|---|---|---|---|---|
 | Servidor principal | Intel Core i5-13400F, 32 GB RAM, NVIDIA RTX 3050 OEM 8 GB | Proxmox VE | IA local, Hermes, Minecraft | 24/7 | 192.168.1.99 |
 | ZimaBoard 2 | Intel N100, 16 GB RAM, eMMC 64 GB nominal, NVMe 1 TB, HDD 1 TB | OpenMediaVault 8 | NAS y aplicaciones Docker | 24/7 | 192.168.1.98 |
@@ -75,39 +75,39 @@ La RTX 3060 pertenece al equipo de juegos, no al servidor PVE.
 | Rango | Uso |
 |---|---|
 | 192.168.1.90–99 | Servidores físicos |
-| 192.168.1.110–149 | Contenedores LXC |
+| 192.168.1.210–214 | Contenedores LXC de Proxmox (migración completada; originalmente previstos en `.110–.114`) |
 | 192.168.1.150–179 | Máquinas virtuales |
 | 192.168.1.180–199 | Laboratorio |
-| 192.168.1.200–254 | DHCP dinámico (propuesta, no verificado) |
+| 192.168.1.200–254 | DHCP dinámico (excluyendo `.210–.214`, asignadas estáticamente a los LXC de Proxmox) |
 
 Configurar el router para que las IP estáticas queden fuera del pool DHCP o con reserva exclusiva por MAC. No asignar una IP hasta comprobar que está libre.
 
 ### Inventario de LXC de Proxmox
 
-| CTID | Hostname | IP estática objetivo | Última IP DHCP observada | MAC | Estado observado |
+| CTID | Hostname | IP estática | Última IP DHCP anterior | MAC | Estado |
 |---|---|---|---|---|---|
-| 100 | minecraft | 192.168.1.110 | 192.168.1.207 | BC:24:11:EA:17:25 | Activo |
-| 101 | debian-llama | 192.168.1.111 | 192.168.1.203 | BC:24:11:AE:DA:32 | Activo |
-| 102 | openwebui | 192.168.1.112 | 192.168.1.204 | BC:24:11:69:C4:5E | Activo |
-| 103 | ollama | 192.168.1.113 | No observada | BC:24:11:C5:0A:BA | Apagado |
-| 104 | hermesagent | 192.168.1.114 | 192.168.1.206 | BC:24:11:7B:3F:DA | Activo |
+| 100 | minecraft | 192.168.1.210 | 192.168.1.207 | BC:24:11:EA:17:25 | Activo |
+| 101 | debian-llama | 192.168.1.211 | 192.168.1.203 | BC:24:11:AE:DA:32 | Activo |
+| 102 | openwebui | 192.168.1.212 | 192.168.1.204 | BC:24:11:69:C4:5E | Activo |
+| 103 | ollama | 192.168.1.213 | No observada | BC:24:11:C5:0A:BA | Apagado |
+| 104 | hermesagent | 192.168.1.214 | 192.168.1.206 | BC:24:11:7B:3F:DA | Activo |
 
 Todos los LXC utilizan eth0 y vmbr0. CT 101 tenía IPv6 automático; debe conservarse. La IP del propio PVE (192.168.1.99) no cambia.
 
-El script previsto en PVE es /root/configurar-ip-lxc.sh. Guarda la configuración anterior y reinicia únicamente los LXC que estaban activos. El script de OMV es /root/configurar-ip-omv.sh; modifica la base de configuración de OMV y despliega systemd-networkd. Confirmar su ejecución y el resultado antes de considerar vigente el direccionamiento nuevo.
+La migración de red se ha completado con las IPs definitivas en `192.168.1.0/24` (ZimaBoard `.98`, PVE `.99`, LXC `.210–.214`) y los problemas de resolución DNS surgidos durante el cambio quedaron resueltos. Scripts empleados: `/root/configurar-ip-lxc.sh` en PVE y `/root/configurar-ip-omv.sh` en OMV.
 
 ## 4. Proxmox VE
 
 ### Servicios
 
-| CTID | Servicio | Acceso objetivo | Función |
+| CTID | Servicio | Acceso | Función |
 |---|---|---|---|
 | Host | Proxmox VE | https://192.168.1.99:8006 | Gestión del hipervisor (puerto estándar) |
-| 100 | Minecraft / Paper + Crafty + Playit | 192.168.1.110:25565 | Servidor de juego |
-| 101 | llama.cpp | http://192.168.1.111:8080/v1 | API de inferencia compatible con OpenAI |
-| 102 | OpenWebUI | 192.168.1.112 (puerto por confirmar) | Interfaz para modelos locales |
-| 103 | Ollama | 192.168.1.113 (habitualmente apagado) | Motor alternativo |
-| 104 | Hermes Agent | https://hermes.bombay-pomano.ts.net | Agentes Orion y Sirius |
+| 100 | Minecraft / Paper + Crafty + Playit | 192.168.1.210:25565 | Servidor de juego |
+| 101 | llama.cpp | http://192.168.1.211:8080/v1 | API de inferencia compatible con OpenAI |
+| 102 | OpenWebUI | 192.168.1.212 (puerto por confirmar) | Interfaz para modelos locales |
+| 103 | Ollama | 192.168.1.213 (habitualmente apagado) | Motor alternativo |
+| 104 | Hermes Agent | 192.168.1.214 / https://hermes.bombay-pomano.ts.net | Agentes Orion y Sirius |
 
 Minecraft fue migrado a PVE con Paper, Crafty Controller y Playit. Directorio del servidor: /opt/minecraft-server. Verificar que cualquier configuración Playit que dependa de la IP anterior se actualice.
 
@@ -165,7 +165,7 @@ Driver: overlay2. Directorio de stacks previsto: docker/stacks/. Confirmar las r
 
 ### Aplicaciones Docker
 
-Direcciones LAN objetivo, sujetas a la verificación de la IP estática del NAS.
+Direcciones LAN vigentes tras completar la migración de red (IP estática del NAS confirmada en `192.168.1.98`; Personal Dashboard actualizado a los nuevos destinos LAN).
 
 | Aplicación | Puerto / acceso |
 |---|---|
@@ -208,7 +208,7 @@ Copia de migración: /root/copia-agent-servios.tar.gz y su fichero .sha256; chec
 
 ## 6. Hermes Agent
 
-Instancia persistente instalada en CT 104 de Proxmox. Usuario del servicio: hermes.
+Instancia persistente instalada en CT 104 de Proxmox (`192.168.1.214`). Usuario del servicio: hermes. Problemas de autenticación resueltos tras la migración de red.
 
 ### Orion
 
@@ -227,7 +227,8 @@ Instancia persistente instalada en CT 104 de Proxmox. Usuario del servicio: herm
 - Skills reducidas para conservar contexto; se decidió desarrollar las propias más adelante. Obsidian y Codex eran las principales candidatas; comprobar lista final.
 - Herramientas reducidas, A2A conservado.
 - Contexto de modelo 65.536 tokens; un único slot de inferencia.
-- ZenNotes MCP configurado en modo lectura con selección reducida de herramientas. Funcionó en Hermes después de reparar la plantilla Jinja; la reconexión al cambiar IP está pendiente de verificar.
+- Inferencia local actualizada al nuevo endpoint de llama.cpp (`http://192.168.1.211:8080/v1`).
+- ZenNotes MCP configurado en modo lectura con selección reducida de herramientas; actualizado a `192.168.1.98` tras la migración de red.
 - Memoria interna ligera; usar conocimiento externo bajo demanda y mantener separados USER.md y MEMORY.md.
 
 SOUL.md acordado:
@@ -326,13 +327,23 @@ hermes -p sirius skills list
 
 Para cambiar la URL de un MCP sin perder su selección de herramientas, usar el nombre exacto de servidor, mantener la ruta y los headers existentes, y verificar con mcp test. No pegar tokens en conversaciones.
 
-## 10. Checklist tras la migración de IP
+## 10. Migración de red (completada) y checklist
 
-- [ ] Confirmar que .98 y .110–.114 están libres y reservadas/excluidas del DHCP.
-- [ ] Verificar IP estática de cada LXC y OMV, conexión al gateway, DNS y persistencia.
-- [ ] Actualizar endpoint del modelo local en Sirius y OpenWebUI a http://192.168.1.111:8080/v1, manteniendo el alias y la clave existente.
-- [ ] Actualizar ZenNotes MCP a la IP 192.168.1.98 conservando exactamente la ruta MCP y autenticación registradas.
-- [ ] Actualizar accesos del Personal Dashboard para los nuevos destinos LAN.
+**Estado:** Migración de red completada el 22 de diciembre de 2026.
+
+**Incidencias resueltas durante la migración:**
+- Resolución de problemas de DNS en la red local tras el cambio de IPs.
+- Resolución de problemas de autenticación en Hermes (`192.168.1.214`).
+- Actualización de Sirius al nuevo endpoint de llama.cpp (`http://192.168.1.211:8080/v1`).
+- Actualización de ZenNotes MCP a la IP estática de ZimaBoard (`192.168.1.98`).
+- Actualización de los accesos en Personal Dashboard a los nuevos destinos LAN.
+
+- [x] Confirmar asignación estática definitiva en `192.168.1.0/24`: ZimaBoard `.98`, PVE `.99` y LXC `.210–.214`.
+- [x] Verificar IP estática de cada LXC y OMV, conexión al gateway, resolución DNS y persistencia.
+- [x] Resolver problemas de DNS y autenticación de Hermes.
+- [x] Actualizar Sirius al nuevo endpoint de llama.cpp (`http://192.168.1.211:8080/v1`), manteniendo el alias y la clave existente.
+- [x] Actualizar ZenNotes MCP a la IP `192.168.1.98` conservando la ruta MCP y autenticación registradas.
+- [x] Actualizar accesos del Personal Dashboard para los nuevos destinos LAN.
 - [ ] Verificar Minecraft, Crafty y Playit.
 - [ ] Verificar Gitea (incluido SSH y ROOT_URL), AgentDesk, ZenNotes, n8n, Vaultwarden y Docker tras el cambio.
 - [ ] Verificar Tailscale Serve y la Webapp de Hermes.
@@ -351,7 +362,7 @@ Para cambiar la URL de un MCP sin perder su selección de herramientas, usar el 
 - ZenNotes: https://github.com/adibhanna/zennotes
 - Tailscale: https://tailscale.com/kb/
 
-Este documento se debe mantener actualizado después de cada cambio de infraestructura. Las direcciones objetivo no sustituyen a una comprobación real del estado de los servicios.
+Este documento se debe mantener actualizado después de cada cambio de infraestructura.
 
 ## Ver también
 
