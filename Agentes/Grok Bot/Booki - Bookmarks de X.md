@@ -4,7 +4,7 @@ tags:
   - agentes
   - grok-bot
 date_created: 2026-11-03
-date_modified: 2026-11-03
+date_modified: 2026-12-23
 status: active
 ---
 
@@ -26,7 +26,7 @@ No especificado (bookmarks de X).
 
 Ver [[Rutinas y cronjobs]]:
 
-- bookmark-digest — martes y viernes hacia las 09:00 (±15 min). **En pausa** hasta que Kike la active.
+- bookmark-digest — martes y viernes hacia las 09:00 (±15 min). **En pausa** hasta que Kike la active (nunca se ha ejecutado; sigue en pausa a 23/12/2026).
 
 ## Con quién colabora
 

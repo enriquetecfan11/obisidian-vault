@@ -4,7 +4,7 @@ tags:
   - agentes
   - grok-bot
 date_created: 2026-11-03
-date_modified: 2026-11-03
+date_modified: 2026-12-23
 status: active
 ---
 
@@ -29,11 +29,13 @@ Flujo de LinkedIn: Kike propone un tema; Nexo o Arvis buscan los datos; Arvis pr
 
 ## Rutinas
 
-Ninguna. Ver [[Rutinas y cronjobs]].
+Ninguna fija. Ver [[Rutinas y cronjobs]].
+
+La rutina puntual «Comparar consumo de Atlas tras los cambios» se ejecutó el 23/12/2026 a las 10:00 (correcta) y quedó en pausa.
 
 ## Con quién colabora
 
-Con todos: [[Nexo - Noticias]], [[Pixel - Experto en Redes]], [[Atlas - Notas]], [[Darío - Diario personal]], [[Warren - Inversor en valor]], [[Notis - AgentDesk]] y [[Booki - Bookmarks de X]].
+Con todos: [[Nexo - Noticias]], [[Pixel - Experto en Redes]], [[Atlas - Notas]], [[Darío - Diario personal]], [[Warren - Inversor en valor]], [[Notis - AgentDesk]], [[Booki - Bookmarks de X]], [[Link - LinkedIn]] y [[Sirius - Homelab]].
 
 ## Límites o reglas
 

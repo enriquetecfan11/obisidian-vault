@@ -7,7 +7,7 @@ tags:
   - procedimiento
   - obsidian
 date_created: 2026-12-16
-date_modified: 2026-12-16
+date_modified: 2026-12-23
 status: active
 ---
 
@@ -103,6 +103,18 @@ Herramientas en `/workspace/atlas-tools/` (documentadas en su `README.md`):
 - `add-prompt.py`: crea notas de prompt con la plantilla y verifica el texto por hash.
 
 Se lee solo la sección necesaria y se reutilizan respuestas mientras el commit no cambie. El clon es de solo lectura: los cambios se preparan y se confirman en el Mac mini.
+
+## Consumo (desde el 16/12/2026)
+
+Cambios aplicados el 16/12/2026 para reducir el consumo de Atlas, sin borrar memoria ni historial:
+
+- Atlas resuelve las tareas sencillas (una nota, una consulta, una edición) directamente. Para cada tarea independiente usa un ayudante nuevo, y solo lo reanuda para continuar esa misma tarea. El ayudante antiguo acumulaba 1.158 entradas, unos 3,2 MB y 68 encargos.
+- Trabaja desde el clon local `/workspace/obsidian-vault`, con el índice `/workspace/atlas-tools/index.json` y los scripts de `/workspace/atlas-tools/`.
+- Un commit por tarea terminada, sin commits vacíos.
+- Los avisos informativos a otros agentes van con prioridad baja y no se envían confirmaciones innecesarias.
+- Las transformaciones con reglas fijas se hacen con scripts guardados y reutilizables.
+
+Mediciones y resto de cambios de consumo de los agentes: [[Grok Bot#Optimización de consumo (16–23/12/2026)]].
 
 ## Relacionado
 

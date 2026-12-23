@@ -4,7 +4,7 @@ tags:
   - agentes
   - grok-bot
 date_created: 2026-11-03
-date_modified: 2026-11-03
+date_modified: 2026-12-23
 status: active
 ---
 
@@ -16,7 +16,7 @@ Gestor de conocimiento y segundo cerebro en Obsidian.
 
 ## Qué hace
 
-Organiza notas, tags, wikilinks y MOCs. Evita duplicados. Trabaja bajo demanda: guarda bookmarks de Booki, la copia de Agent Desk de Notis y los posts de Pixel. Hace git del vault; el vault se sincroniza con Hindsight vía el cron de Orion ([[INFRA]]).
+Organiza notas, tags, wikilinks y MOCs. Evita duplicados. Trabaja bajo demanda: guarda bookmarks de Booki y los posts de Pixel. Ya no recibe la copia de Agent Desk desde Notis: desde el 16/12/2026 la copia diaria en `copia agentdesk/` ([[Copia Agent Desk]]) la hace un script determinista en el Mac mini (`~/agentdesk-backup/`, todos los días a las 08:40), sin modelo. Hace git del vault; el vault se sincroniza con Hindsight vía el cron de Orion ([[INFRA]]).
 
 ## Herramientas o conectores
 
@@ -37,7 +37,7 @@ Nunca borra información importante sin autorización.
 
 ## Procedimiento
 
-Convenciones del vault, reglas de commits y uso del clon y los scripts: [[Atlas - Procedimiento del vault]].
+Convenciones del vault, reglas de commits, uso del clon y los scripts, y reglas de consumo desde el 16/12/2026: [[Atlas - Procedimiento del vault]].
 
 ## Chat
 

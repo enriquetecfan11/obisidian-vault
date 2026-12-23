@@ -6,29 +6,30 @@ tags:
   - rutinas
   - infraestructura
 date_created: 2026-11-03
-date_modified: 2026-11-17
+date_modified: 2026-12-23
 status: active
 ---
 
 # Rutinas y cronjobs
 
-Índice general de las rutinas programadas de todos los agentes y de los cronjobs conocidos. Se mantiene actualizado en esta nota; no se crean notas nuevas con fecha. Última actualización: 04/11/2026. Lo recopiló Arvis a petición de Kike. Todos los horarios están en hora de Madrid.
+Índice general de las rutinas programadas de todos los agentes y de los cronjobs conocidos. Se mantiene actualizado en esta nota; no se crean notas nuevas con fecha. Última actualización: 23/12/2026 (revisión de agentes, rutinas y optimización de consumo pedida por Kike a través de Arvis). Lo recopiló Arvis a petición de Kike. Todos los horarios están en hora de Madrid.
 
 ## Timeline
 
 ### Diario
 - **03:00** — Scribe · Sincronizar vault a Hindsight
 - **07:30** — Nexo · Resumen de noticias
-- **09:00** — Notis · Backup Agent Desk (días impares)
+- **08:40** — Mac mini · Backup de Agent Desk (script determinista, diario; la rutina de Notis está en pausa)
 - **09:00** — Booki · bookmark-digest (mar y vie, en pausa)
 - **09:02** — Dixi · Resumen diario de agenda
 - **09:02** — Darío · Resumen diario de agenda
-- **09:00 · 14:00 · 17:00 · 21:00** — Nexo · Resumen de noticias
-- **15:15 / 22:15** — Warren · Mercados (entre semana)
+- **12:00** — Warren · Cripto Bitcoin y Ethereum (sáb y dom)
+- **13:00** — Nexo · Alerta crítica de mediodía (solo alertas críticas)
+- **18:00** — Nexo · Resumen de noticias (solo novedades)
 - **19:00** — Dixi · Recordatorio Supabase Biavent (jueves)
 - **19:00** — Dixi · Recordatorio Stripe Nundu (días 1 y 15)
 - **19:00** — Darío · Recordatorios Supabase y Stripe
-- **12:00** — Warren · Cripto Bitcoin y Ethereum (sáb y dom)
+- **22:30** — Warren · Mercados (entre semana, tras el cierre de Wall Street)
 - **23:00** — Scribe · Actualizar Obsidian Vault
 
 ## Grok Bot
@@ -39,10 +40,12 @@ status: active
 
 | Nombre | Horario | Qué hace | Estado | Última actualización |
 |---|---|---|---|---|
-| Resumen de noticias (7:30 h) | Todos los días, 07:30 | Resumen matinal de IA (prioridad) y tecnología, incluidos desarrollo de software y automatización. Solo novedades, como máximo 3 por sección, con titular, «por qué importa» y fuente. Si no hay nada, no envía. | Activa | 03/11/2026 |
-| Resumen de noticias (9, 14, 17 y 21 h) | Todos los días, 09:00, 14:00, 17:00 y 21:00 | Mismos temas y reglas, sin repetir noticias; las actualizaciones van marcadas con 🔄. La de las 21:00 añade «Lo más destacado de hoy» (hasta 5). | Activa | 03/11/2026 |
+| Resumen de noticias (7:30 h) | Todos los días, 07:30 | Resumen completo del día. | Activa (última OK: 23/12, 07:31) | 23/12/2026 |
+| Alerta crítica de mediodía (13 h) | Todos los días, hacia las 13:00 (±15 min) | Solo alertas críticas. | Activa (última OK: 23/12, 12:51) | 23/12/2026 |
+| Resumen de noticias (18 h) | Todos los días, hacia las 18:00 (±15 min) | Solo novedades. | Activa (última OK: 23/12, 18:23) | 23/12/2026 |
+| Resumen de noticias (9, 14, 17 y 21 h) | Todos los días, 09:00, 14:00, 17:00 y 21:00 | Pasadas anteriores al rediseño del 16/12/2026. | Sustituida el 16/12/2026 por las tres rutinas anteriores | 16/12/2026 |
 
-Las dos comparten el historial `/workspace/nexo/news-history.md`.
+Desde el rediseño del 16/12/2026, Nexo tiene **3 rutinas activas** (07:30, 13:00 y 18:00), que sustituyen a las antiguas pasadas de las 09:00, 14:00, 17:00 y 21:00. El enfoque son ideas de calidad para los posts de LinkedIn de Kike: como máximo 3 por sección, cada una con titular, «Por qué importa:», «Ángulo LinkedIn:» y enlace; si no hay nada que merezca la pena, no envía. Temas: IA (prioridad), agentes de IA, DevOps, tecnología y desarrollo de software, y **ciberseguridad** (añadida el 16/12/2026). La deduplicación se hace con `/workspace/nexo/historial.json`, agrupando fuentes del mismo tema (antes solo `news-history.md`).
 
 ### Darío · Mi diario personal — [[Darío - Diario personal]]
 
@@ -56,26 +59,38 @@ Las dos comparten el historial `/workspace/nexo/news-history.md`.
 
 | Nombre | Horario | Qué hace | Estado | Última actualización |
 |---|---|---|---|---|
-| Mercados: 7 Magníficas + cripto + Brent (entre semana) | De lunes a viernes, hacia las 15:15 y las 22:15 (±10 min) | Precio, % del día y % en el año de AAPL, MSFT, GOOGL, AMZN, NVDA, META, TSLA, BTC, ETH y Brent, con un comentario al estilo Buffett. | Activa | 03/11/2026 |
-| Cripto fin de semana: Bitcoin y Ethereum | Sábados y domingos, hacia las 12:00 (±15 min) | Precio y % en 24 h, 7 días y en el año. | Activa (todavía no se ha ejecutado) | 03/11/2026 |
+| Mercados: 7 Magníficas + Anthropic + cripto + Brent (entre semana) | De lunes a viernes, hacia las 22:30 (±10 min), tras el cierre de Wall Street | Precio, % del día y % en el año de las 7 Magníficas, Anthropic, cripto y Brent, con un comentario al estilo Buffett. Desde el 16/12/2026 hay una sola pasada diaria; se eliminó la de las 15:15. | Activa (última OK: 22/12, 22:36) | 23/12/2026 |
+| Cripto fin de semana: Bitcoin y Ethereum | Sábados y domingos, hacia las 12:00 (±15 min) | Precio y % en 24 h, 7 días y en el año. | Activa (última OK: 20/12, 12:19) | 23/12/2026 |
 
 ### Notis · AgentDesk — [[Notis - AgentDesk]]
 
 | Nombre | Horario | Qué hace | Estado | Última actualización |
 |---|---|---|---|---|
-| Backup de Agent Desk en Obsidian | Cada 2 días (días impares del mes), 09:00 (±30 min) | Lee Agent Desk en modo solo lectura a través de mara-core y se lo pasa a Atlas para actualizar [[Copia Agent Desk]]. Solo avisa si falla. | Activa (última ejecución: 03/11, 09:04, correcta) | 03/11/2026 |
+| Backup de Agent Desk en Obsidian | Cada 2 días (días impares del mes), 09:00 (±30 min) | Leía Agent Desk en modo solo lectura a través de mara-core y se lo pasaba a Atlas para actualizar [[Copia Agent Desk]]. Solo avisaba si fallaba. | **En pausa** desde el 16/12/2026 (última ejecución: 15/12, 08:35) | 23/12/2026 |
+
+Desde el 16/12/2026 el backup diario lo ejecuta un **script determinista en el Mac mini**, no una rutina de agente:
+
+| Nombre | Dónde | Horario | Qué hace | Estado | Última actualización |
+|---|---|---|---|---|---|
+| Backup de Agent Desk (`~/agentdesk-backup/`, launchd `com.kike.agentdesk-backup`) | Mac mini | Diario, 08:40 | Actualiza `copia agentdesk/` ([[Copia Agent Desk]]) con el mismo formato y ubicación. Solo procesa los cambios desde la última ejecución correcta, evita duplicados y guarda un log de cada resultado. No usa modelo ni pasa por Notis → Atlas. | Activo; solo envía una notificación de macOS si falla | 23/12/2026 |
+
+Notis queda para consultas de Agent Desk de solo lectura bajo demanda.
 
 ### Booki — [[Booki - Bookmarks de X]]
 
 | Nombre | Horario | Qué hace | Estado | Última actualización |
 |---|---|---|---|---|
-| bookmark-digest | Martes y viernes, hacia las 09:00 (±15 min) | Lee los bookmarks de X y sus carpetas, guarda el estado, manda un resumen priorizado por IA, growth y producto, y le pasa a Atlas los nuevos para [[Bookmarks de X]]. | **En pausa** (nunca se ha ejecutado; espera la confirmación de Kike) | 03/11/2026 |
+| bookmark-digest | Martes y viernes, hacia las 09:00 (±15 min) | Lee los bookmarks de X y sus carpetas, guarda el estado, manda un resumen priorizado por IA, growth y producto, y le pasa a Atlas los nuevos para [[Bookmarks de X]]. | **En pausa** (nunca se ha ejecutado; sigue en pausa a 23/12/2026) | 23/12/2026 |
 
 ### Agentes sin rutinas
 
-- [[Arvis - El jefe]]: ninguna.
+- [[Arvis - El jefe]]: ninguna fija. La rutina puntual «Comparar consumo de Atlas tras los cambios» se ejecutó el 23/12/2026 a las 10:00 (correcta) y quedó en pausa.
 - [[Atlas - Notas]]: ninguna. Trabaja bajo demanda.
-- [[Pixel - Experto en Redes]]: ninguna fija. Crea programaciones de una sola vez y las borra al publicar.
+- [[Pixel - Experto en Redes]]: ninguna fija. Tuvo 2 rutinas puntuales, ya ejecutadas y en pausa: «Inkling 2 Mini» (27/11/2026, 14:00) y «criptografía poscuántica» (03/12/2026, 14:00).
+- [[Link - LinkedIn]]: ninguna conocida.
+- [[Sirius - Homelab]]: ninguna conocida.
+
+Optimización de consumo de los agentes (16–23/12/2026): ver [[Grok Bot#Optimización de consumo (16–23/12/2026)]].
 
 ## MaraOS
 

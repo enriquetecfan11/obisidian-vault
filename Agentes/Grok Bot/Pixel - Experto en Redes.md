@@ -4,7 +4,7 @@ tags:
   - agentes
   - grok-bot
 date_created: 2026-11-03
-date_modified: 2026-11-03
+date_modified: 2026-12-23
 status: active
 ---
 
@@ -25,6 +25,11 @@ No especificado (LinkedIn conectado para programar/publicar; X no conectado).
 ## Rutinas
 
 Sin rutinas fijas. Ver [[Rutinas y cronjobs]].
+
+Tuvo 2 rutinas puntuales, ya ejecutadas y en pausa:
+
+- «Inkling 2 Mini» — 27/11/2026, 14:00.
+- «criptografía poscuántica» — 03/12/2026, 14:00.
 
 ## Con quién colabora
 
