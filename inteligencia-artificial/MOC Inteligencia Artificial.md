@@ -7,7 +7,7 @@ tags:
   - pkm
 project: none
 date_created: 2026-10-05
-date_modified: 2026-12-20
+date_modified: 2026-12-23
 status: active
 ---
 # MOC Inteligencia Artificial
@@ -54,6 +54,7 @@ status: active
 
 ## Seguridad y comunidad
 
+- [[Artex - El general de la IA detrás de los ciberataques autónomos]] — herramienta china open source convertida en orquestador ofensivo de agentes IA (elDiario.es, dic 2026)
 - [[Autorización para agentes IA - CIBA, RAR, OBO y OAuth 2.1 en MCP]] — CIBA, RAR, OBO y OAuth 2.1 aplicados a agentes y MCP
 - [[CAI Framework - Inteligencia Artificial Seguridad]] — framework CAI / seguridad en IA
 - [[Todo de IA - Comunidad]] — mapa de la comunidad Todo de IA (guías y repos)
