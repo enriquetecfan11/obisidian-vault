@@ -39,6 +39,16 @@ Se han excluido los reshares sin texto propio, las publicaciones sin texto y los
 - Un 0 en las métricas puede significar que el contador estaba oculto, y las cifras pueden haber cambiado desde la extracción.
 - Dos textos conservan saltos de línea `\r\n` por fidelidad literal.
 
+## Newsletter de LinkedIn
+
+Dataset de las **43 ediciones** de la newsletter de LinkedIn «Mantente al día con la IA», del 2024-11-04 al 2026-06-15.
+
+- **Archivo:** `linkedin_newsletter.jsonl`, junto al dataset de posts.
+- **SHA-256:** `8b579bd33982a8d1797a0722a7f9dc4d6f7e071bc315eadac46e84c20bc2218d`
+- **Notas:** una nota por edición en `redes-sociales/linkedin/newsletter/ediciones/`, indexadas en [[MOC Newsletter - Mantente al día con la IA]].
+
+JSON Lines en UTF-8, un objeto por edición, con los campos `index`, `date`, `date_iso`, `title`, `url`, `likes`, `comments`, `word_count`, `char_count` y `markdown`.
+
 ## Relacionado
 
 - [[Panel de publicaciones]]

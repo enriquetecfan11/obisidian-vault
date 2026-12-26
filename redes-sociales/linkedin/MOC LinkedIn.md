@@ -8,7 +8,7 @@ tags:
   - redes-sociales
 project: none
 date_created: 2026-10-05
-date_modified: 2026-11-26
+date_modified: 2026-12-26
 status: active
 ---
 # MOC LinkedIn
@@ -108,6 +108,10 @@ SORT date_created DESC
 ## Relacionado con agentes
 
 - [[Arvis - El jefe]] — agente OpenClaw de vigilancia tech → contenido LinkedIn
+
+## Newsletter
+
+- [[MOC Newsletter - Mantente al día con la IA]] — 43 ediciones de «Mantente al día con la IA» (2024-11-04 → 2026-06-15)
 
 ## Ver también
 
