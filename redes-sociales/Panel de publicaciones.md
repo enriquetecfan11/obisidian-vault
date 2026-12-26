@@ -4,7 +4,7 @@ tags:
   - linkedin
   - redes-sociales
 date_created: 2026-10-17
-date_modified: 2026-12-03
+date_modified: 2026-12-26
 ---
 
 # Panel de publicaciones
@@ -37,6 +37,7 @@ Tabla que se actualiza sola a partir de las notas «Post LinkedIn» de `redes-so
 
 ## Borradores pendientes
 
+- [[Post LinkedIn - Portfolio 2027 - 2026-12-26]] (LinkedIn, borrador listo para programar)
 - [[Post LinkedIn - Meta Muse Wonder - 2026-10-13]] (LinkedIn, sin publicar)
 - Descartado: [[Post LinkedIn - n8n Agents y 3.0 - 2026-10-29]] (26/11/2026)
 
